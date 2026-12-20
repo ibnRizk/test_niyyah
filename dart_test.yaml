@@ -1,0 +1,3 @@
+# `integration`: needs a running backend, see test/integration.
+tags:
+  integration:

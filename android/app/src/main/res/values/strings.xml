@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">نية</string>
+    <string name="widget_fallback">جدّد نيتك لله</string>
+    <string name="widget_wird_morning">ورد الصباح</string>
+    <string name="widget_wird_evening">ورد المساء</string>
+    <string name="widget_wird_sleep">أذكار النوم</string>
+    <string name="widget_description">نية تتغير مع وقت يومك</string>
+    <string name="salawat_widget_title">الصلاة على النبي ﷺ</string>
+    <string name="salawat_widget_phrase">اللهم صلِّ وسلِّم على نبينا محمد</string>
+    <string name="salawat_widget_start">اضغط الدائرة مع كل صلاة</string>
+    <string name="salawat_widget_progress">{n} من {m} اليوم</string>
+    <string name="salawat_widget_goal_done">{n} اليوم · بلغت وردك</string>
+    <string name="salawat_widget_tap">صلِّ على النبي</string>
+    <string name="salawat_widget_description">عدّاد الصلاة على النبي ﷺ على شاشتك</string>
+</resources>

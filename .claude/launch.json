@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "niyyah-backend",
+      "runtimeExecutable": "php",
+      "runtimeArgs": ["D:/niyya/niyyah-backend/artisan", "serve", "--host=127.0.0.1", "--port=8000"],
+      "port": 8000
+    }
+  ]
+}

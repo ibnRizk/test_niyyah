@@ -1,0 +1,532 @@
+{
+  "version": 1,
+  "categories": [
+    {
+      "id": "day",
+      "icon": "sunrise",
+      "tone": "amber",
+      "title": { "ar": "بداية اليوم", "en": "Morning" },
+      "moment": { "ar": "في بداية اليوم", "en": "Starting the day" },
+      "intro": { "ar": "اجعل يومك كله لله من أوله، فتصير عاداتك عبادات.", "en": "Dedicate the whole day to Allah from its start, and your habits become worship." },
+      "intentions": [
+        {
+          "id": "day_all_for_allah",
+          "title": { "ar": "أن يكون يومي كله لله", "en": "That my whole day is for Allah" },
+          "evidence": { "type": "quran", "text": "﴿قُلْ إِنَّ صَلَاتِي وَنُسُكِي وَمَحْيَايَ وَمَمَاتِي لِلَّهِ رَبِّ الْعَالَمِينَ﴾", "source": { "ar": "الأنعام: ١٦٢", "en": "Al-An'am 6:162" } }
+        },
+        {
+          "id": "day_no_harm",
+          "title": { "ar": "أن يسلم الناس من لساني ويدي", "en": "That people are safe from my tongue and hand" },
+          "evidence": { "type": "hadith", "text": "«المسلم من سلم المسلمون من لسانه ويده»", "source": { "ar": "متفق عليه", "en": "Bukhari & Muslim" } }
+        },
+        {
+          "id": "day_smile",
+          "title": { "ar": "أن أبتسم في وجوه الناس صدقة", "en": "To smile at people as charity" },
+          "evidence": { "type": "hadith", "text": "«تبسُّمك في وجه أخيك لك صدقة»", "source": { "ar": "رواه الترمذي", "en": "Tirmidhi" } }
+        },
+        {
+          "id": "day_good_word",
+          "title": { "ar": "ألا أقول إلا كلمة طيبة", "en": "To speak only good words" },
+          "evidence": { "type": "hadith", "text": "«والكلمة الطيبة صدقة»", "source": { "ar": "متفق عليه", "en": "Bukhari & Muslim" } }
+        }
+      ]
+    },
+    {
+      "id": "food",
+      "icon": "food",
+      "tone": "amber",
+      "title": { "ar": "الطعام", "en": "Eating" },
+      "moment": { "ar": "قبل الطعام", "en": "Before eating" },
+      "intro": { "ar": "عملٌ واحد ونوايا كثيرة، ولكل نيةٍ أجرها.", "en": "One action, many intentions, and each intention has its reward." },
+      "intentions": [
+        {
+          "id": "food_strength",
+          "title": { "ar": "التقوّي على طاعة الله", "en": "To gain strength for obeying Allah" },
+          "evidence": { "type": "hadith", "text": "«المؤمن القوي خيرٌ وأحب إلى الله من المؤمن الضعيف»", "source": { "ar": "رواه مسلم", "en": "Muslim" } }
+        },
+        {
+          "id": "food_sunnah",
+          "title": { "ar": "اتباع السنة في آداب الطعام", "en": "To follow the Sunnah in eating etiquette" },
+          "evidence": { "type": "hadith", "text": "«يا غلام، سمِّ الله، وكُل بيمينك، وكُل مما يليك»", "source": { "ar": "متفق عليه", "en": "Bukhari & Muslim" } }
+        },
+        {
+          "id": "food_gratitude",
+          "title": { "ar": "شكر الله على النعمة", "en": "To thank Allah for the blessing" },
+          "evidence": { "type": "quran", "text": "﴿لَئِن شَكَرْتُمْ لَأَزِيدَنَّكُمْ﴾", "source": { "ar": "إبراهيم: ٧", "en": "Ibrahim 14:7" } }
+        },
+        {
+          "id": "food_praise",
+          "title": { "ar": "حمد الله بعد الأكل", "en": "To praise Allah after eating" },
+          "evidence": { "type": "hadith", "text": "«إن الله ليرضى عن العبد أن يأكل الأكلة فيحمده عليها»", "source": { "ar": "رواه مسلم", "en": "Muslim" } }
+        },
+        {
+          "id": "food_family",
+          "title": { "ar": "إطعام الأهل وإدخال السرور عليهم", "en": "To feed my family and bring them joy" },
+          "evidence": { "type": "hadith", "text": "«أفضل دينار ينفقه الرجل دينار ينفقه على عياله»", "source": { "ar": "رواه مسلم", "en": "Muslim" } }
+        },
+        {
+          "id": "food_body",
+          "title": { "ar": "حفظ الجسد فهو أمانة", "en": "To care for my body as a trust" },
+          "evidence": { "type": "hadith", "text": "«فإن لجسدك عليك حقًّا»", "source": { "ar": "رواه البخاري", "en": "Bukhari" } }
+        }
+      ]
+    },
+    {
+      "id": "work",
+      "icon": "work",
+      "tone": "emerald",
+      "title": { "ar": "العمل", "en": "Work" },
+      "moment": { "ar": "قبل العمل", "en": "Before work" },
+      "intro": { "ar": "سعيك في رزقك عبادة إذا ابتغيت به وجه الله.", "en": "Earning a living is worship when you seek Allah's pleasure in it." },
+      "intentions": [
+        {
+          "id": "work_sincerity",
+          "title": { "ar": "الإخلاص لله في السعي", "en": "Sincerity to Allah in my effort" },
+          "evidence": { "type": "hadith", "text": "«إنما الأعمال بالنيات، وإنما لكل امرئ ما نوى»", "source": { "ar": "متفق عليه", "en": "Bukhari & Muslim" } }
+        },
+        {
+          "id": "work_self_reliance",
+          "title": { "ar": "إعفاف نفسي وأهلي عن السؤال", "en": "To keep myself and family from asking others" },
+          "evidence": { "type": "hadith", "text": "«ما أكل أحدٌ طعامًا قط خيرًا من أن يأكل من عمل يده»", "source": { "ar": "رواه البخاري", "en": "Bukhari" } }
+        },
+        {
+          "id": "work_excellence",
+          "title": { "ar": "الإتقان في العمل", "en": "Excellence in my work" },
+          "evidence": { "type": "hadith", "text": "«إن الله يحب إذا عمل أحدكم عملًا أن يتقنه»", "source": { "ar": "رواه الطبراني وحسّنه الألباني", "en": "Tabarani (hasan)" } }
+        },
+        {
+          "id": "work_benefit",
+          "title": { "ar": "نفع الناس وقضاء حوائجهم", "en": "To benefit people and meet their needs" },
+          "evidence": { "type": "hadith", "text": "«أحبُّ الناس إلى الله أنفعهم للناس»", "source": { "ar": "رواه الطبراني وحسّنه الألباني", "en": "Tabarani (hasan)" } }
+        },
+        {
+          "id": "work_trust",
+          "title": { "ar": "أداء الأمانة", "en": "To fulfil the trust" },
+          "evidence": { "type": "quran", "text": "﴿إِنَّ اللَّهَ يَأْمُرُكُمْ أَن تُؤَدُّوا الْأَمَانَاتِ إِلَىٰ أَهْلِهَا﴾", "source": { "ar": "النساء: ٥٨", "en": "An-Nisa 4:58" } }
+        },
+        {
+          "id": "work_provide",
+          "title": { "ar": "النفقة على الأهل احتسابًا", "en": "To provide for my family, seeking reward" },
+          "evidence": { "type": "hadith", "text": "«إذا أنفق الرجل على أهله يحتسبها فهو له صدقة»", "source": { "ar": "متفق عليه", "en": "Bukhari & Muslim" } }
+        }
+      ]
+    },
+    {
+      "id": "study",
+      "icon": "book",
+      "tone": "violet",
+      "title": { "ar": "العلم", "en": "Study" },
+      "moment": { "ar": "قبل المذاكرة", "en": "Before studying" },
+      "intro": { "ar": "كل ساعة مذاكرة خطوة في طريق إلى الجنة إذا صحّت النية.", "en": "Every hour of study is a step on a path to Paradise when the intention is right." },
+      "intentions": [
+        {
+          "id": "study_path",
+          "title": { "ar": "طلب العلم عبادةً لله", "en": "Seeking knowledge as worship" },
+          "evidence": { "type": "hadith", "text": "«من سلك طريقًا يلتمس فيه علمًا سهّل الله له به طريقًا إلى الجنة»", "source": { "ar": "رواه مسلم", "en": "Muslim" } }
+        },
+        {
+          "id": "study_ignorance",
+          "title": { "ar": "رفع الجهل عن نفسي وعن غيري", "en": "To remove ignorance from myself and others" },
+          "evidence": { "type": "quran", "text": "﴿قُلْ هَلْ يَسْتَوِي الَّذِينَ يَعْلَمُونَ وَالَّذِينَ لَا يَعْلَمُونَ﴾", "source": { "ar": "الزمر: ٩", "en": "Az-Zumar 39:9" } }
+        },
+        {
+          "id": "study_lasting",
+          "title": { "ar": "علمٌ ينتفع به الناس بعدي", "en": "Knowledge that benefits people after me" },
+          "evidence": { "type": "hadith", "text": "«إذا مات الإنسان انقطع عمله إلا من ثلاث… أو علمٍ يُنتفع به»", "source": { "ar": "رواه مسلم", "en": "Muslim" } }
+        },
+        {
+          "id": "study_increase",
+          "title": { "ar": "الاستزادة من العلم", "en": "To grow in knowledge" },
+          "evidence": { "type": "quran", "text": "﴿وَقُل رَّبِّ زِدْنِي عِلْمًا﴾", "source": { "ar": "طه: ١١٤", "en": "Ta-Ha 20:114" } }
+        },
+        {
+          "id": "study_parents",
+          "title": { "ar": "برّ والديّ بالاجتهاد", "en": "To honour my parents by working hard" },
+          "evidence": { "type": "quran", "text": "﴿وَبِالْوَالِدَيْنِ إِحْسَانًا﴾", "source": { "ar": "البقرة: ٨٣", "en": "Al-Baqarah 2:83" } }
+        }
+      ]
+    },
+    {
+      "id": "sleep",
+      "icon": "moon",
+      "tone": "blue",
+      "title": { "ar": "النوم", "en": "Sleep" },
+      "moment": { "ar": "قبل النوم", "en": "Before sleep" },
+      "intro": { "ar": "نومك عبادة إن نويت. اجعل آخر ما في قلبك الليلة نيةً صالحة.", "en": "Your sleep is worship if you intend it. Let a good intention be the last thing in your heart tonight." },
+      "intentions": [
+        {
+          "id": "sleep_reward",
+          "title": { "ar": "احتساب النومة للتقوّي على القيام والفجر", "en": "Counting my sleep as reward, to rise for night prayer and Fajr" },
+          "evidence": { "type": "hadith", "text": "«أما أنا فأنام وأقوم، فأحتسب نومتي كما أحتسب قومتي»", "source": { "ar": "معاذ بن جبل · رواه البخاري", "en": "Mu'adh ibn Jabal · Bukhari" } }
+        },
+        {
+          "id": "sleep_wudu",
+          "title": { "ar": "النوم على طهارة", "en": "To sleep in a state of purity" },
+          "evidence": { "type": "hadith", "text": "«إذا أتيت مضجعك فتوضأ وضوءك للصلاة»", "source": { "ar": "متفق عليه", "en": "Bukhari & Muslim" } }
+        },
+        {
+          "id": "sleep_right_side",
+          "title": { "ar": "النوم على الشق الأيمن اتباعًا للسنة", "en": "To sleep on my right side following the Sunnah" },
+          "evidence": { "type": "hadith", "text": "«ثم اضطجع على شقك الأيمن»", "source": { "ar": "متفق عليه", "en": "Bukhari & Muslim" } }
+        },
+        {
+          "id": "sleep_rest",
+          "title": { "ar": "إراحة الجسد ليتقوى على الطاعة", "en": "To rest my body for more worship" },
+          "evidence": { "type": "hadith", "text": "«فإن لجسدك عليك حقًّا»", "source": { "ar": "رواه البخاري", "en": "Bukhari" } }
+        },
+        {
+          "id": "sleep_dhikr",
+          "title": { "ar": "ختم اليوم بذكر الله", "en": "To end the day remembering Allah" },
+          "evidence": { "type": "quran", "text": "﴿الَّذِينَ يَذْكُرُونَ اللَّهَ قِيَامًا وَقُعُودًا وَعَلَىٰ جُنُوبِهِمْ﴾", "source": { "ar": "آل عمران: ١٩١", "en": "Aal-Imran 3:191" } }
+        }
+      ]
+    },
+    {
+      "id": "sport",
+      "icon": "pulse",
+      "tone": "coral",
+      "title": { "ar": "الرياضة", "en": "Exercise" },
+      "moment": { "ar": "قبل التمرين", "en": "Before exercising" },
+      "intro": { "ar": "جسدك أمانة، وقوته عونٌ لك على الطاعة.", "en": "Your body is a trust, and its strength helps you obey." },
+      "intentions": [
+        {
+          "id": "sport_strength",
+          "title": { "ar": "التقوّي على الطاعة", "en": "To grow strong for worship" },
+          "evidence": { "type": "hadith", "text": "«المؤمن القوي خيرٌ وأحب إلى الله من المؤمن الضعيف»", "source": { "ar": "رواه مسلم", "en": "Muslim" } }
+        },
+        {
+          "id": "sport_health",
+          "title": { "ar": "شكر نعمة الصحة وحفظها", "en": "To be grateful for health and preserve it" },
+          "evidence": { "type": "hadith", "text": "«نعمتان مغبونٌ فيهما كثيرٌ من الناس: الصحة والفراغ»", "source": { "ar": "رواه البخاري", "en": "Bukhari" } }
+        },
+        {
+          "id": "sport_prepare",
+          "title": { "ar": "إعداد القوة", "en": "To prepare strength" },
+          "evidence": { "type": "quran", "text": "﴿وَأَعِدُّوا لَهُم مَّا اسْتَطَعْتُم مِّن قُوَّةٍ﴾", "source": { "ar": "الأنفال: ٦٠", "en": "Al-Anfal 8:60" } }
+        },
+        {
+          "id": "sport_body_right",
+          "title": { "ar": "إعطاء الجسد حقه", "en": "To give my body its right" },
+          "evidence": { "type": "hadith", "text": "«فإن لجسدك عليك حقًّا»", "source": { "ar": "رواه البخاري", "en": "Bukhari" } }
+        }
+      ]
+    },
+    {
+      "id": "family",
+      "icon": "home",
+      "tone": "olive",
+      "title": { "ar": "الأسرة", "en": "Family" },
+      "moment": { "ar": "مع الأهل", "en": "With family" },
+      "intro": { "ar": "وقتك مع أهلك من أعظم القربات إن نويت به البر والصلة.", "en": "Time with family is a great act of devotion when you intend kindness and ties." },
+      "intentions": [
+        {
+          "id": "family_parents",
+          "title": { "ar": "برّ الوالدين", "en": "Honouring my parents" },
+          "evidence": { "type": "quran", "text": "﴿وَقَضَىٰ رَبُّكَ أَلَّا تَعْبُدُوا إِلَّا إِيَّاهُ وَبِالْوَالِدَيْنِ إِحْسَانًا﴾", "source": { "ar": "الإسراء: ٢٣", "en": "Al-Isra 17:23" } }
+        },
+        {
+          "id": "family_ties",
+          "title": { "ar": "صلة الرحم", "en": "Keeping family ties" },
+          "evidence": { "type": "hadith", "text": "«من أحب أن يُبسط له في رزقه ويُنسأ له في أثره فليصل رحمه»", "source": { "ar": "متفق عليه", "en": "Bukhari & Muslim" } }
+        },
+        {
+          "id": "family_kindness",
+          "title": { "ar": "حسن العشرة مع أهلي", "en": "Being good to my household" },
+          "evidence": { "type": "hadith", "text": "«خيركم خيركم لأهله، وأنا خيركم لأهلي»", "source": { "ar": "رواه الترمذي", "en": "Tirmidhi" } }
+        },
+        {
+          "id": "family_joy",
+          "title": { "ar": "إدخال السرور عليهم", "en": "To bring them joy" },
+          "evidence": { "type": "hadith", "text": "«أحبُّ الأعمال إلى الله سرورٌ تُدخله على مسلم»", "source": { "ar": "رواه الطبراني وحسّنه الألباني", "en": "Tabarani (hasan)" } }
+        },
+        {
+          "id": "family_raise",
+          "title": { "ar": "تربية الأبناء على الخير", "en": "Raising my children upon good" },
+          "evidence": { "type": "quran", "text": "﴿قُوا أَنفُسَكُمْ وَأَهْلِيكُمْ نَارًا﴾", "source": { "ar": "التحريم: ٦", "en": "At-Tahrim 66:6" } }
+        }
+      ]
+    },
+    {
+      "id": "outing",
+      "icon": "road",
+      "tone": "teal",
+      "title": { "ar": "الخروج والسفر", "en": "Going out" },
+      "moment": { "ar": "قبل الخروج", "en": "Before going out" },
+      "intro": { "ar": "كل خطوة خارج بيتك يمكن أن تُكتب لك إن خرجت متوكلًا ناويًا الخير.", "en": "Every step outside can be written for you if you go out trusting Allah and intending good." },
+      "intentions": [
+        {
+          "id": "outing_trust",
+          "title": { "ar": "التوكل على الله", "en": "Relying on Allah" },
+          "evidence": { "type": "hadith", "text": "«إذا خرج الرجل من بيته فقال: بسم الله، توكلت على الله…»", "source": { "ar": "رواه أبو داود والترمذي", "en": "Abu Dawud & Tirmidhi" } }
+        },
+        {
+          "id": "outing_provision",
+          "title": { "ar": "السعي في طلب الرزق", "en": "Striving for provision" },
+          "evidence": { "type": "quran", "text": "﴿فَامْشُوا فِي مَنَاكِبِهَا وَكُلُوا مِن رِّزْقِهِ﴾", "source": { "ar": "الملك: ١٥", "en": "Al-Mulk 67:15" } }
+        },
+        {
+          "id": "outing_reflect",
+          "title": { "ar": "التفكر في خلق الله", "en": "Reflecting on Allah's creation" },
+          "evidence": { "type": "quran", "text": "﴿قُلْ سِيرُوا فِي الْأَرْضِ فَانظُرُوا كَيْفَ بَدَأَ الْخَلْقَ﴾", "source": { "ar": "العنكبوت: ٢٠", "en": "Al-Ankabut 29:20" } }
+        },
+        {
+          "id": "outing_road",
+          "title": { "ar": "إماطة الأذى عن الطريق", "en": "Removing harm from the road" },
+          "evidence": { "type": "hadith", "text": "«وتُميط الأذى عن الطريق صدقة»", "source": { "ar": "متفق عليه", "en": "Bukhari & Muslim" } }
+        }
+      ]
+    },
+    {
+      "id": "charity",
+      "icon": "hand",
+      "tone": "rose",
+      "title": { "ar": "الصدقة", "en": "Charity" },
+      "moment": { "ar": "قبل الصدقة", "en": "Before giving" },
+      "intro": { "ar": "الصدقة تقع في يد الله قبل يد الفقير، فأحسن نيتها.", "en": "Charity reaches Allah before it reaches the poor, so perfect its intention." },
+      "intentions": [
+        {
+          "id": "charity_face",
+          "title": { "ar": "ابتغاء وجه الله وحده", "en": "Seeking Allah's face alone" },
+          "evidence": { "type": "quran", "text": "﴿إِنَّمَا نُطْعِمُكُمْ لِوَجْهِ اللَّهِ لَا نُرِيدُ مِنكُمْ جَزَاءً وَلَا شُكُورًا﴾", "source": { "ar": "الإنسان: ٩", "en": "Al-Insan 76:9" } }
+        },
+        {
+          "id": "charity_purify",
+          "title": { "ar": "تطهير المال والنفس", "en": "Purifying my wealth and soul" },
+          "evidence": { "type": "quran", "text": "﴿خُذْ مِنْ أَمْوَالِهِمْ صَدَقَةً تُطَهِّرُهُمْ وَتُزَكِّيهِم بِهَا﴾", "source": { "ar": "التوبة: ١٠٣", "en": "At-Tawbah 9:103" } }
+        },
+        {
+          "id": "charity_secret",
+          "title": { "ar": "الإخفاء بعيدًا عن الرياء", "en": "Giving in secret, away from showing off" },
+          "evidence": { "type": "hadith", "text": "«ورجلٌ تصدّق بصدقة فأخفاها حتى لا تعلم شماله ما تنفق يمينه»", "source": { "ar": "متفق عليه", "en": "Bukhari & Muslim" } }
+        },
+        {
+          "id": "charity_blessing",
+          "title": { "ar": "اليقين بأن الصدقة لا تنقص المال", "en": "Certainty that charity never decreases wealth" },
+          "evidence": { "type": "hadith", "text": "«ما نقصت صدقةٌ من مال»", "source": { "ar": "رواه مسلم", "en": "Muslim" } }
+        }
+      ]
+    },
+    {
+      "id": "prayer",
+      "icon": "mosque",
+      "tone": "indigo",
+      "title": { "ar": "الصلاة", "en": "Prayer" },
+      "moment": { "ar": "قبل الصلاة", "en": "Before prayer" },
+      "intro": { "ar": "حضور القلب قبل التكبير يغيّر الصلاة كلها.", "en": "A present heart before takbir changes the whole prayer." },
+      "intentions": [
+        {
+          "id": "prayer_khushu",
+          "title": { "ar": "الخشوع وحضور القلب", "en": "Humility and a present heart" },
+          "evidence": { "type": "quran", "text": "﴿قَدْ أَفْلَحَ الْمُؤْمِنُونَ ۝ الَّذِينَ هُمْ فِي صَلَاتِهِمْ خَاشِعُونَ﴾", "source": { "ar": "المؤمنون: ١-٢", "en": "Al-Mu'minun 23:1-2" } }
+        },
+        {
+          "id": "prayer_on_time",
+          "title": { "ar": "أداء الصلاة في وقتها", "en": "Praying on time" },
+          "evidence": { "type": "quran", "text": "﴿إِنَّ الصَّلَاةَ كَانَتْ عَلَى الْمُؤْمِنِينَ كِتَابًا مَّوْقُوتًا﴾", "source": { "ar": "النساء: ١٠٣", "en": "An-Nisa 4:103" } }
+        },
+        {
+          "id": "prayer_waiting",
+          "title": { "ar": "انتظار الصلاة بعد الصلاة", "en": "Waiting for the next prayer" },
+          "evidence": { "type": "hadith", "text": "«لا يزال أحدكم في صلاةٍ ما دامت الصلاة تحبسه»", "source": { "ar": "متفق عليه", "en": "Bukhari & Muslim" } }
+        },
+        {
+          "id": "prayer_steps",
+          "title": { "ar": "احتساب الخطى إلى المسجد", "en": "Counting my steps to the mosque" },
+          "evidence": { "type": "hadith", "text": "«لم يخطُ خطوةً إلا رُفعت له بها درجة، وحُطّ عنه بها خطيئة»", "source": { "ar": "متفق عليه", "en": "Bukhari & Muslim" } }
+        }
+      ]
+    },
+    {
+      "id": "fasting",
+      "icon": "crescent",
+      "tone": "plum",
+      "title": { "ar": "الصيام", "en": "Fasting" },
+      "moment": { "ar": "قبل الصيام", "en": "Before fasting" },
+      "intro": { "ar": "الصيام سرّ بينك وبين الله، فاملأه بالنوايا قبل أن تمسك.", "en": "Fasting is a secret between you and Allah; fill it with intentions before you begin." },
+      "intentions": [
+        {
+          "id": "fasting_iman",
+          "title": { "ar": "أن أصوم إيمانًا واحتسابًا", "en": "To fast with faith, seeking the reward" },
+          "evidence": {
+            "type": "hadith",
+            "text": "«من صام رمضان إيمانًا واحتسابًا غُفر له ما تقدّم من ذنبه»",
+            "source": { "ar": "متفق عليه", "en": "Bukhari & Muslim" }
+          }
+        },
+        {
+          "id": "fasting_taqwa",
+          "title": { "ar": "أن أبلغ بالصيام التقوى", "en": "To reach piety through fasting" },
+          "evidence": {
+            "type": "quran",
+            "text": "﴿يَا أَيُّهَا الَّذِينَ آمَنُوا كُتِبَ عَلَيْكُمُ الصِّيَامُ كَمَا كُتِبَ عَلَى الَّذِينَ مِن قَبْلِكُمْ لَعَلَّكُمْ تَتَّقُونَ﴾",
+            "source": { "ar": "البقرة: ١٨٣", "en": "Al-Baqarah 2:183" }
+          }
+        },
+        {
+          "id": "fasting_suhoor",
+          "title": { "ar": "أن أتسحّر اتباعًا للسنة", "en": "To eat suhoor following the Sunnah" },
+          "evidence": {
+            "type": "hadith",
+            "text": "«تسحّروا فإنّ في السحور بركة»",
+            "source": { "ar": "متفق عليه", "en": "Bukhari & Muslim" }
+          }
+        },
+        {
+          "id": "fasting_tongue",
+          "title": { "ar": "أن أصون لساني عن الزور واللغو", "en": "To guard my tongue from falsehood and idle talk" },
+          "evidence": {
+            "type": "hadith",
+            "text": "«من لم يدع قول الزور والعمل به فليس لله حاجة في أن يدع طعامه وشرابه»",
+            "source": { "ar": "رواه البخاري", "en": "Bukhari" }
+          }
+        },
+        {
+          "id": "fasting_feed",
+          "title": { "ar": "أن أفطّر صائمًا", "en": "To give a fasting person their iftar" },
+          "evidence": {
+            "type": "hadith",
+            "text": "«من فطّر صائمًا كان له مثل أجره، غير أنه لا ينقص من أجر الصائم شيئًا»",
+            "source": { "ar": "رواه الترمذي", "en": "Tirmidhi" }
+          }
+        },
+        {
+          "id": "fasting_rayyan",
+          "title": { "ar": "أن أدخل الجنة من باب الريّان", "en": "To enter Paradise through the gate of Ar-Rayyan" },
+          "evidence": {
+            "type": "hadith",
+            "text": "«إنّ في الجنة بابًا يقال له الريّان، يدخل منه الصائمون يوم القيامة»",
+            "source": { "ar": "متفق عليه", "en": "Bukhari & Muslim" }
+          }
+        }
+      ]
+    },
+    {
+      "id": "dhikr",
+      "icon": "dhikr",
+      "tone": "gold",
+      "title": { "ar": "الأذكار", "en": "Remembrance" },
+      "moment": { "ar": "قبل الذكر", "en": "Before dhikr" },
+      "intro": { "ar": "ذكرٌ بنيّة حاضرة يحيي القلب ويثقل الميزان.", "en": "Remembrance with a present intention revives the heart and weighs heavy on the scale." },
+      "intentions": [
+        {
+          "id": "dhikr_remembered",
+          "title": { "ar": "أن يذكرني الله", "en": "That Allah remembers me" },
+          "evidence": {
+            "type": "quran",
+            "text": "﴿فَاذْكُرُونِي أَذْكُرْكُمْ وَاشْكُرُوا لِي وَلَا تَكْفُرُونِ﴾",
+            "source": { "ar": "البقرة: ١٥٢", "en": "Al-Baqarah 2:152" }
+          }
+        },
+        {
+          "id": "dhikr_peace",
+          "title": { "ar": "أن يطمئن قلبي", "en": "That my heart finds peace" },
+          "evidence": {
+            "type": "quran",
+            "text": "﴿أَلَا بِذِكْرِ اللَّهِ تَطْمَئِنُّ الْقُلُوبُ﴾",
+            "source": { "ar": "الرعد: ٢٨", "en": "Ar-Ra'd 13:28" }
+          }
+        },
+        {
+          "id": "dhikr_alive",
+          "title": { "ar": "أن يحيا قلبي بذكر الله", "en": "That my heart comes alive with remembrance" },
+          "evidence": {
+            "type": "hadith",
+            "text": "«مثل الذي يذكر ربه والذي لا يذكر ربه مثل الحي والميت»",
+            "source": { "ar": "رواه البخاري", "en": "Bukhari" }
+          }
+        },
+        {
+          "id": "dhikr_best_deed",
+          "title": { "ar": "أن أعمل خير الأعمال وأزكاها", "en": "To do the best and purest of deeds" },
+          "evidence": {
+            "type": "hadith",
+            "text": "«ألا أنبئكم بخير أعمالكم وأزكاها عند مليككم... ذكر الله»",
+            "source": { "ar": "رواه الترمذي", "en": "Tirmidhi" }
+          }
+        },
+        {
+          "id": "dhikr_palm",
+          "title": { "ar": "أن تُغرس لي نخلة في الجنة", "en": "That a palm tree is planted for me in Paradise" },
+          "evidence": {
+            "type": "hadith",
+            "text": "«من قال: سبحان الله العظيم وبحمده، غُرست له نخلة في الجنة»",
+            "source": { "ar": "رواه الترمذي", "en": "Tirmidhi" }
+          }
+        },
+        {
+          "id": "dhikr_mufarridun",
+          "title": { "ar": "أن أكون من المفرِّدين السابقين", "en": "To be among the foremost who remember Allah much" },
+          "evidence": {
+            "type": "hadith",
+            "text": "«سبق المفرِّدون... الذاكرون الله كثيرًا والذاكرات»",
+            "source": { "ar": "رواه مسلم", "en": "Muslim" }
+          }
+        }
+      ]
+    },
+    {
+      "id": "salawat",
+      "icon": "salawat",
+      "tone": "emerald",
+      "title": { "ar": "الصلاة على النبي ﷺ", "en": "Salawat on the Prophet ﷺ" },
+      "moment": { "ar": "قبل الصلاة على النبي ﷺ", "en": "Before sending salawat" },
+      "intro": { "ar": "صلاةٌ واحدة عليه ﷺ يصلي الله عليك بها عشرًا، فأحضر قلبك قبلها.", "en": "One salawat on him ﷺ and Allah blesses you tenfold; bring your heart to it first." },
+      "intentions": [
+        {
+          "id": "salawat_obey",
+          "title": { "ar": "امتثال أمر الله بالصلاة على نبيه", "en": "Obeying Allah's command to send salawat on His Prophet" },
+          "evidence": {
+            "type": "quran",
+            "text": "﴿إِنَّ اللَّهَ وَمَلَائِكَتَهُ يُصَلُّونَ عَلَى النَّبِيِّ ۚ يَا أَيُّهَا الَّذِينَ آمَنُوا صَلُّوا عَلَيْهِ وَسَلِّمُوا تَسْلِيمًا﴾",
+            "source": { "ar": "الأحزاب: ٥٦", "en": "Al-Ahzab 33:56" }
+          }
+        },
+        {
+          "id": "salawat_ten",
+          "title": { "ar": "أن يصلي الله عليّ بها عشرًا", "en": "That Allah blesses me tenfold for it" },
+          "evidence": {
+            "type": "hadith",
+            "text": "«من صلّى عليّ صلاةً صلّى الله عليه بها عشرًا»",
+            "source": { "ar": "رواه مسلم", "en": "Muslim" }
+          }
+        },
+        {
+          "id": "salawat_worry",
+          "title": { "ar": "أن يكفيني الله همّي ويغفر ذنبي", "en": "That Allah relieves my worries and forgives my sins" },
+          "evidence": {
+            "type": "hadith",
+            "text": "«إذن تُكفى همّك، ويُغفر لك ذنبك»",
+            "source": { "ar": "رواه الترمذي", "en": "Tirmidhi" }
+          }
+        },
+        {
+          "id": "salawat_closest",
+          "title": { "ar": "أن أكون أقرب الناس منه يوم القيامة", "en": "To be closest to him on the Day of Judgement" },
+          "evidence": {
+            "type": "hadith",
+            "text": "«أولى الناس بي يوم القيامة أكثرهم عليّ صلاة»",
+            "source": { "ar": "رواه الترمذي", "en": "Tirmidhi" }
+          }
+        },
+        {
+          "id": "salawat_love",
+          "title": { "ar": "محبةً له ﷺ ووفاءً بحقه", "en": "Out of love for him ﷺ and fulfilling his right" },
+          "evidence": {
+            "type": "hadith",
+            "text": "«لا يؤمن أحدكم حتى أكون أحبّ إليه من والده وولده والناس أجمعين»",
+            "source": { "ar": "متفق عليه", "en": "Bukhari & Muslim" }
+          }
+        },
+        {
+          "id": "salawat_not_miser",
+          "title": { "ar": "ألا أكون بخيلًا إذا ذُكر", "en": "Not to be a miser when he is mentioned" },
+          "evidence": {
+            "type": "hadith",
+            "text": "«البخيل من ذُكرتُ عنده فلم يصلّ عليّ»",
+            "source": { "ar": "رواه الترمذي", "en": "Tirmidhi" }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+# The native splash only covers engine start-up; SplashScreen in Dart picks
+# up from the same frame and plays the animation.
+flutter_native_splash:
+  color: "#0A2018"
+  image: assets/branding/splash.png
+  android_12:
+    color: "#0A2018"
+    image: assets/branding/splash.png
+  fullscreen: false
+  web: false
